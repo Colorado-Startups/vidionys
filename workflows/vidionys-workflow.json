@@ -1,0 +1,16 @@
+{
+  "schema": "colympus-workflow/1",
+  "agent": "vidionys",
+  "name": "Vidionys",
+  "model": "Lightricks/LTX-2.5",
+  "model_file": "ltx-2.5-fast-int8.safetensors",
+  "crusoe_vm_type": "l40s-48gb.1x",
+  "vram_goal_gb": 39,
+  "est_model_gib": 32,
+  "mini_game": "Reel Tempo",
+  "licence_id": "ltx-2-community",
+  "ai_label_required": true,
+  "attribution_required": false,
+  "voice_cloning_default": false,
+  "verified_date": "2026-12-25"
+}

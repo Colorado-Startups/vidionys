@@ -1,0 +1,25 @@
+{
+  "schema": "licences/1",
+  "package": "vidionys",
+  "read": "2026-12-25",
+  "licences": [
+    {
+      "id": "ltx-2-community",
+      "name": "LTX-2.x Community License",
+      "class": "revenue-capped",
+      "version": "2.x",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "source_read": "https://huggingface.co/Lightricks/LTX-2.5 2026-12-25",
+      "commercial_model_use": true,
+      "commercial_outputs": true,
+      "revenue_cap_usd": 10000000,
+      "ai_label_required": true,
+      "files": [
+        "ltx-2.5-fast-int8.safetensors"
+      ],
+      "terms": [
+        "Free commercial use under US$10M ARR. Clause 5 public AI disclosure required."
+      ]
+    }
+  ]
+}
