@@ -1,0 +1,67 @@
+# Vidionys (vid-ee-OH-nis) Hero Agent Blueprint
+id: "vidionys"
+name: "Vidionys"
+pronunciation: "vid-ee-OH-nis"
+tagline: "Five-second launch reels with LTX-2.5 Fast int8 and mandatory Clause 5 AI disclosure on Crusoe l40s-48gb.1x."
+archetype: "workflow"
+repo_owner: "Colorado-Startups"
+kit_version: "1.7.0"
+disclosure: "AI-powered Hero Agent. LTX-2.x Community License covers free commercial use under US$10M ARR with mandatory Clause 5 public AI disclosure."
+distribution:
+  linux_free: true
+  store_app: false
+  store_price_usd: 0
+asset_pipelines:
+  oss_first: true
+  models:
+    - "blender-3d"
+    - "blender-mcp"
+    - "blender-rigify"
+    - "gltf-transform"
+    - "meshoptimizer"
+    - "ktx2-basis"
+    - "comfyui-flux2-klein-4b"
+    - "material-maker"
+    - "comfyui-mochi-1"
+    - "threejs-webgl"
+    - "pixijs-2d"
+    - "godot-mcp"
+    - "kokoro-webaudio"
+  optional_paid_adapters:
+    meshy3d: false
+    rive_editor: false
+    elevenlabs: false
+    suno: false
+    bria_fibo2: false
+ai_clients:
+  - "hermes"
+  - "goose"
+  - "openclaw"
+  - "openhands"
+  - "opencode"
+  - "jan"
+  - "anythingllm"
+  - "ollama"
+  - "claude"
+  - "antigravity"
+  - "openai"
+  - "m365-copilot"
+  - "grok"
+  - "zed"
+  - "devin"
+  - "github-copilot"
+  - "cursor"
+  - "windsurf"
+  - "lmstudio"
+quests:
+  - { id: "vidionys-q1", title: "Render a labelled 5-second teaser clip", xp: 140 }
+  - { id: "vidionys-q2", title: "Pass a cut to Foloki for SFX or Linken for release copy", xp: 125 }
+boss_audits:
+  - { id: "siren-secrets", title: "Siren of Secrets", shield: "Shield 1: Clean Hull", category: "secrets-csp", xp: 180 }
+  - { id: "hydra-bloat", title: "Hydra of Bloat", shield: "Shield 2: Lean Rig", category: "bundle-budget", xp: 260 }
+  - { id: "kraken-edge", title: "Kraken of Drift", shield: "Shield 3: Zero-Card Edge", category: "free-edge", xp: 320 }
+  - { id: "warden-glb", title: "Warden of Meshes", shield: "Shield 4: 3D Stage Budget", category: "glb-budget", xp: 400 }
+  - { id: "titan-mcp", title: "Titan of Specs", shield: "Shield 5: MCP Conformance", category: "mcp-conformance", xp: 500 }
+domain_tools:
+  - "plan_video_reel"
+  - "check_clause5_label"
