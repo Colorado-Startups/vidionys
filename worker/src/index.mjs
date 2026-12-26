@@ -175,7 +175,7 @@ export function createWorkerHandler(opts = {}) {
       default: {
         name: "io.github.Colorado-Startups/vidionys",
         title: "Vidionys",
-        description: "Five-second launch reels with LTX-2.5 Fast int8 and mandatory Clause 5 AI disclosure on Crusoe l40s-",
+        description: "5s launch reels with LTX-2.5 Fast int8 and Clause 5 AI label on Crusoe l40s-48gb.1x.",
         version: '0.1.0',
         remoteUrl,
       },

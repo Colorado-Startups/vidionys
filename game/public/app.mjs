@@ -32,6 +32,18 @@ function mountMiniGame() {
     wrap.appendChild(lbl);
     const btn = el('button', { type: 'button', class: 'primary', id: 'stageBtn' }, 'Stage LTX-2.5 Job (Sample)');
     btn.disabled = true;
+    const buildPayload = (acknowledged) => ({
+      agent: AGENT.slug,
+      model: AGENT.modelId,
+      licence_id: AGENT.licenceId,
+      revenue_cap_usd: AGENT.revenueCapUsd,
+      ai_label_required: true,
+      ai_label_acknowledged: acknowledged,
+      ai_label_text: 'Made with AI (LTX-2.5)',
+      duration_seconds: 5,
+      estimated_vram_gb: 39,
+      beats: ['hold', 'push', 'pan', 'hold'],
+    });
     const sync = () => {
       btn.disabled = !cb.checked;
       setOut(
@@ -39,23 +51,16 @@ function mountMiniGame() {
           ? 'Clause 5 disclosure confirmed. Ready to stage (Sample Mode, 0 XP).'
           : 'Clause 5 checkbox required before staging.',
         cb.checked,
-        {
-          agent: AGENT.slug,
-          model: AGENT.modelId,
-          licence_id: AGENT.licenceId,
-          revenue_cap_usd: AGENT.revenueCapUsd,
-          ai_label_required: true,
-          ai_label_acknowledged: cb.checked,
-          ai_label_text: 'Made with AI (LTX-2.5)',
-          duration_seconds: 5,
-          estimated_vram_gb: 39,
-          beats: ['hold', 'push', 'pan', 'hold'],
-        },
+        buildPayload(cb.checked),
       );
     };
     cb.addEventListener('change', sync);
     btn.addEventListener('click', () => {
-      setOut('Staged 4-beat storyboard preview with Clause 5 AI stamp (Sample Mode, 0 XP).', true, JSON.parse(payloadEl.textContent));
+      if (!cb.checked) {
+        sync();
+        return;
+      }
+      setOut('Staged 4-beat storyboard preview with Clause 5 AI stamp (Sample Mode, 0 XP).', true, buildPayload(true));
     });
     host.append(wrap, btn);
     sync();
@@ -70,7 +75,7 @@ function mountMiniGame() {
     const box = el('div', { class: 'consent', id: 'cloneConsentBox' });
     box.hidden = true;
     const mk = (id, text) => {
-      const l = el('label', { style: 'display:block;margin:4px 0;' });
+      const l = el('label', { class: 'consent-item' });
       const i = el('input', { type: 'checkbox', id });
       l.append(i, el('span', {}, ' ' + text));
       box.appendChild(l);
