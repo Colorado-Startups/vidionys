@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Pure Web Standards Brand v5.10.0 light-only Sample-Mode mini-game for Vidionys.
+// Pure Web Standards Brand v6.1.0 light-only Sample-Mode mini-game for Vidionys.
 const AGENT = {"slug":"vidionys","name":"Vidionys","modelId":"Lightricks/LTX-2.5","licenceId":"ltx-2-community","revenueCapUsd":10000000,"aiLabelRequired":true,"attributionRequired":false,"miniGame":"Reel Tempo"};
 
 function el(tag, attrs = {}, text) {
