@@ -5,7 +5,7 @@ pronunciation: "vid-ee-OH-nis"
 tagline: "Five-second launch reels with LTX-2.5 Fast int8 and mandatory Clause 5 AI disclosure on Crusoe l40s-48gb.1x."
 archetype: "workflow"
 repo_owner: "Colorado-Startups"
-kit_version: "1.7.0"
+kit_version: "1.9.0"
 disclosure: "AI-powered Hero Agent. LTX-2.x Community License covers free commercial use under US$10M ARR with mandatory Clause 5 public AI disclosure."
 distribution:
   linux_free: true
