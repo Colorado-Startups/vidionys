@@ -11,6 +11,7 @@ Five-second launch reels with LTX-2.5 Fast int8 and mandatory Clause 5 AI disclo
 | Licence | `ltx-2-community` (`revenue-capped`) |
 | Mini-Game | Reel Tempo (Sample Mode `$0`, `0` XP) |
 | Prop | Brass Zoetrope Reel |
+| 3D Model | `game/public/vidionys.glb` (`1,290,860` B, `15,869` tris, `Greeting`, `Dance`, `Battle` clips) |
 | Handoffs | foloki, linken, legallas |
 
 ## Run checks
